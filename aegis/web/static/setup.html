@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en" class="setup-page">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AEGIS — Setup & Capabilities</title>
+  <link rel="stylesheet" href="/css/workspace.css" />
+  <link rel="stylesheet" href="/css/tailwind.css" />
+  <link rel="stylesheet" href="/css/brand.css" />
+  <style>
+    /* /setup is a NORMAL document page, not the fixed app shell. workspace.css pins
+       `html, body { height: 100%; overflow: hidden }` and `body { display: flex }`,
+       which suppresses document scrolling entirely on this standalone page. Override
+       for the setup page only (class-scoped; the workspace shell is untouched). */
+    html.setup-page { height: auto; min-height: 100%; overflow: visible; }
+    html.setup-page body { display: block; height: auto; min-height: 100vh; overflow-y: auto; }
+    .setup-wrap { max-width: 820px; margin: 0 auto; padding: 28px 24px 72px; }
+    .setup-toolbar { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 20px; }
+    .setup-brand { display: flex; align-items: center; gap: 10px; font-weight: 700; font-size: 15px; letter-spacing: 0.02em; }
+    .setup-brand-mark { width: 28px; height: 28px; border-radius: 8px; background: var(--accent); color: var(--bg-root); display: grid; place-items: center; font-weight: 800; }
+    .setup-title { font-size: 22px; font-weight: 700; margin: 4px 0 4px; }
+    .setup-lede { color: var(--text-muted); font-size: 13.5px; margin-bottom: 24px; line-height: 1.6; }
+    .cap-block { border: 1px solid var(--border); border-radius: 10px; background: var(--bg-primary); padding: 14px 16px; margin-bottom: 14px; }
+    .cap-head { display: flex; align-items: center; gap: 10px; }
+    .cap-name { font-family: var(--mono); font-size: 13px; font-weight: 700; }
+    .cap-role { color: var(--text-muted); font-size: 12.5px; }
+    .cap-how { font-size: 12.5px; line-height: 1.6; color: var(--text-primary); }
+    .cap-how code { font-family: var(--mono); font-size: 11.5px; background: var(--bg-raised); border: 1px solid var(--border); padding: 1px 5px; border-radius: 4px; }
+    .cap-note { font-size: 12px; color: var(--text-muted); line-height: 1.55; margin-top: 6px; }
+    .pill { padding: 2px 9px; border-radius: var(--radius-pill); border: 1px solid var(--border); font-family: var(--mono); font-size: 10.5px; }
+    .pill.ok { color: var(--ok); border-color: rgba(52,211,153,0.3); }
+    .pill.fail { color: var(--err); border-color: rgba(248,113,113,0.3); }
+    .pill.unknown { color: var(--text-muted); }
+    .setup-status-line { font-size: 12px; color: var(--text-muted); margin-bottom: 16px; }
+    .setup-hr { border: none; border-top: 1px solid var(--border); margin: 26px 0; }
+    .back-link { display: inline-flex; align-items: center; gap: 6px; font-size: 13px; color: var(--accent); text-decoration: none; }
+    .back-link:hover { text-decoration: underline; }
+    ol.steps { margin: 8px 0 0 18px; padding: 0; }
+    ol.steps li { font-size: 12.5px; line-height: 1.7; }
+  </style>
+</head>
+<body class="setup-page">
+  <div class="setup-wrap">
+    <div class="setup-toolbar">
+      <div class="setup-brand">
+        <span class="setup-brand-mark">A</span>
+        <span>AEGIS — Security Capabilities</span>
+      </div>
+      <a class="back-link" href="/" onclick="if (history.length > 1) { event.preventDefault(); history.back(); }">← Back to workspace</a>
+    </div>
+
+    <h1 class="setup-title">Setup &amp; capabilities</h1>
+    <div class="setup-lede">
+      The <strong>System attention required</strong> card in the workspace reports capabilities that AEGIS
+      currently cannot reach. Nothing here is installed or changed by AEGIS; the card is informational — the
+      assessment still runs with what is available, and a missing component never blocks persistence or hides
+      the results of the components that did run. This page explains each capability and how to provide it.
+      Configuration lives in <code>.env</code> or the environment, as described in
+      <code>.env.example</code> and <code>config/settings.py</code>.
+    </div>
+
+    <div id="live-status" class="setup-status-line">Checking live capability status…</div>
+
+    <div class="cap-block">
+      <div class="cap-head">
+        <span class="pill fail" data-pill="nuclei">unknown</span>
+        <span class="cap-name">nuclei</span>
+        <span class="cap-role">template-based vulnerability scanner</span>
+      </div>
+      <div class="cap-how">
+        Nuclei runs against an assessment target to detect known vulnerabilities from its template library. When
+        the <code>nuclei</code> binary is unavailable AEGIS reports it under <em>needs attention</em> and skips
+        that engine's checks — the rest of the scan and the report still complete. The check is purely
+        informational; the overall assessment is not failed because of it.
+      </div>
+      <div class="cap-note">
+        How AEGIS looks for it (order matters, see <code>_resolve_tool</code> in <code>config/settings.py</code>):
+        <ol class="steps">
+          <li>Environment override <code>AEGIS_NUCLEI_BIN</code> (a path or a command name).</li>
+          <li>A <code>nuclei</code> binary already on the system <code>PATH</code>.</li>
+          <li>A project-bundled binary at <code>tools/nuclei/</code> for your OS.</li>
+          <li>The current Python environment's <code>Scripts</code>/<code>bin</code> directory.</li>
+        </ol>
+        To make it available: install the Nuclei release yourself (it is never auto-installed), put the binary on
+        <code>PATH</code>, or set <code>AEGIS_NUCLEI_BIN</code> to its location — then restart AEGIS so the engine
+        is re-resolved. Updating templates follows the project's normal <code>data/templates</code> workflow.
+      </div>
+    </div>
+
+    <div class="cap-block">
+      <div class="cap-head">
+        <span class="pill fail" data-pill="httpx">unknown</span>
+        <span class="cap-name">httpx</span>
+        <span class="cap-role">HTTP probing / web asset discovery</span>
+      </div>
+      <div class="cap-how">
+        httpx probes live hosts, status codes and headers during discovery. If it is missing, discovery degrades
+        but the assessment continues. Resolution order: <code>AEGIS_HTTPX_BIN</code> → system <code>PATH</code>
+        → <code>tools/httpx/</code> → Python environment. </div>
+    </div>
+
+    <div class="cap-block">
+      <div class="cap-head">
+        <span class="pill fail" data-pill="ffuf">unknown</span>
+        <span class="cap-name">ffuf</span>
+        <span class="cap-role">directory / parameter fuzzing</span>
+      </div>
+      <div class="cap-how">
+        ffuf discovers hidden paths and parameters on the target. If it is missing, fuzzing checks are skipped.
+        Resolution order: <code>AEGIS_FFUF_BIN</code> → system <code>PATH</code> → <code>tools/ffuf/</code> →
+        Python environment. </div>
+    </div>
+
+    <div class="cap-block">
+      <div class="cap-head">
+        <span class="pill fail" data-pill="sqlmap">unknown</span>
+        <span class="cap-name">sqlmap</span>
+        <span class="cap-role">SQL injection testing</span>
+      </div>
+      <div class="cap-how">
+        sqlmap tests for SQL injection when the assessment reaches that capability. If it is missing, those probes
+        are skipped. Resolution order: <code>AEGIS_SQLMAP_BIN</code> → system <code>PATH</code> → Python
+        environment. </div>
+    </div>
+
+    <div class="cap-block">
+      <div class="cap-head">
+        <span class="pill fail" data-pill="llm">unknown</span>
+        <span class="cap-name">llm</span>
+        <span class="cap-role">AI analysis and explanations</span>
+      </div>
+      <div class="cap-how">
+        The model powers findings explanations, summaries and conversational answers. By default AEGIS uses a
+        local Ollama instance; when it cannot be reached AEGIS switches to a deterministic fallback rather than
+        failing. Configure via <code>AEGIS_LLM_PROVIDER</code>, <code>AEGIS_LLM_BASE_URL</code>,
+        <code>AEGIS_LLM_MODEL</code>, and <code>AEGIS_LLM_API_KEY</code> if your provider needs one (see
+        <code>.env.example</code>). For Ollama: install and run <code>ollama serve</code>, then restart AEGIS.
+      </div>
+      <div class="cap-note">
+        The API key is held only in the platform secret store / <code>.env</code> — its value is never printed by
+        this page or the product.
+      </div>
+    </div>
+
+    <div class="cap-block">
+      <div class="cap-head">
+        <span class="pill fail" data-pill="storage">unknown</span>
+        <span class="cap-name">storage</span>
+        <span class="cap-role">session artifact persistence</span>
+      </div>
+      <div class="cap-how">
+        AEGIS persists sessions, artifacts and reports under its data directory. Writable storage is the one
+        critical capability: without it assessments cannot be saved. If the card flags storage, confirm the data
+        directory is writable, that no second AEGIS instance holds the single-writer lock (<code>.writer</code>),
+        and that the optional <code>AEGIS_DATA_DIR</code> relocation points at a writable location. Restart AEGIS
+        after fixing the owner/permissions.
+      </div>
+    </div>
+
+    <hr class="setup-hr" />
+    <div class="setup-lede">
+      Reading this page does not change anything. AEGIS never installs a missing engine automatically, never
+      guesses credentials, and never executes setup commands on your behalf. After providing a capability,
+      restart AEGIS and the attention card updates on the next dependency check. Back returns you to your
+      assessment, which remains bound through <code>?sid=</code>.
+    </div>
+  </div>
+
+  <script>
+    // Progressive enhancement only: reflect what the server reports about each capability.
+    // Fails silently (e.g. when the endpoint requires a key the static page cannot present).
+    (function () {
+      var pills = {};
+      document.querySelectorAll('[data-pill]').forEach(function (p) { pills[p.dataset.pill] = p; });
+      var line = document.getElementById('live-status');
+      fetch('/api/health/dependencies').then(function (r) { return r.json(); }).then(function (d) {
+        var any = false, unknown = 0;
+        if (d && d.engines) {
+          ['nuclei', 'httpx', 'ffuf', 'sqlmap'].forEach(function (name) {
+            var p = pills[name]; if (!p) return; any = true;
+            var ok = d.engines[name] === true;
+            p.textContent = ok ? 'ok' : 'needs attention';
+            p.className = 'pill ' + (ok ? 'ok' : 'fail');
+          });
+        }
+        if (d && d.llm) {
+          var p = pills.llm; if (p) {
+            any = true;
+            var ok = d.llm.reachable === true;
+            p.textContent = ok ? 'ok' : 'needs attention';
+            p.className = 'pill ' + (ok ? 'ok' : 'fail');
+          }
+        }
+        if (d && d.storage) {
+          var p = pills.storage; if (p) {
+            any = true;
+            var ok = d.storage.writable === true;
+            p.textContent = ok ? 'ok' : 'needs attention';
+            p.className = 'pill ' + (ok ? 'ok' : 'fail');
+          }
+        }
+        line.textContent = any
+          ? 'Live status from /api/health/dependencies (a component shown as needs attention is reported, not blocking).'
+          : 'Live status is unavailable right now; the guidance below still applies.';
+      }).catch(function () {
+        line.textContent = 'Live status is unavailable right now; the guidance below still applies.';
+        Object.keys(pills).forEach(function (k) {
+          pills[k].textContent = 'see below';
+          pills[k].className = 'pill unknown';
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

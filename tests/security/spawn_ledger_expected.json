@@ -1,0 +1,1696 @@
+{
+  "files_scanned": 190,
+  "sites": [
+    {
+      "key": "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+      "file": "aegis/fabric/contained_exec.py",
+      "line": 46,
+      "col": 45,
+      "call": "subprocess.Popen",
+      "qualname": "run_contained",
+      "module": "aegis.fabric.contained_exec",
+      "kind": "call",
+      "classification": "contained",
+      "follow_up": null
+    },
+    {
+      "key": "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+      "file": "aegis/fabric/process_tree.py",
+      "line": 474,
+      "col": 33,
+      "call": "subprocess.Popen",
+      "qualname": "create_contained_process",
+      "module": "aegis.fabric.process_tree",
+      "kind": "dynamic_reference",
+      "classification": "helper_allowed",
+      "follow_up": null
+    },
+    {
+      "key": "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+      "file": "aegis/fabric/process_tree.py",
+      "line": 618,
+      "col": 12,
+      "call": "subprocess.run",
+      "qualname": "terminate_process_tree",
+      "module": "aegis.fabric.process_tree",
+      "kind": "call",
+      "classification": "helper_allowed",
+      "follow_up": null
+    },
+    {
+      "key": "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+      "file": "aegis/fabric/process_tree.py",
+      "line": 640,
+      "col": 20,
+      "call": "subprocess.run",
+      "qualname": "terminate_process_tree",
+      "module": "aegis.fabric.process_tree",
+      "kind": "call",
+      "classification": "helper_allowed",
+      "follow_up": null
+    },
+    {
+      "key": "aegis/intel/engines.py|_spawn_engine_proc.factory|subprocess.Popen|call",
+      "file": "aegis/intel/engines.py",
+      "line": 279,
+      "col": 15,
+      "call": "subprocess.Popen",
+      "qualname": "_spawn_engine_proc.factory",
+      "module": "aegis.intel.engines",
+      "kind": "call",
+      "classification": "contained",
+      "follow_up": null
+    },
+    {
+      "key": "config/settings.py|_contained_probe|subprocess.Popen|call",
+      "file": "config/settings.py",
+      "line": 143,
+      "col": 45,
+      "call": "subprocess.Popen",
+      "qualname": "_contained_probe",
+      "module": "config.settings",
+      "kind": "call",
+      "classification": "contained",
+      "follow_up": null
+    },
+    {
+      "key": "tools/isolated_tenant_lab.py|run_cli|subprocess.run|call",
+      "file": "tools/isolated_tenant_lab.py",
+      "line": 141,
+      "col": 11,
+      "call": "subprocess.run",
+      "qualname": "run_cli",
+      "module": "tools.isolated_tenant_lab",
+      "kind": "call",
+      "classification": "helper_allowed",
+      "follow_up": null
+    },
+    {
+      "key": "tools/isolated_tenant_lab.py|provision|subprocess.run|call",
+      "file": "tools/isolated_tenant_lab.py",
+      "line": 225,
+      "col": 27,
+      "call": "subprocess.run",
+      "qualname": "provision",
+      "module": "tools.isolated_tenant_lab",
+      "kind": "call",
+      "classification": "helper_allowed",
+      "follow_up": null
+    },
+    {
+      "key": "tools/isolated_tenant_lab.py|AegisProcess.__init__|subprocess.Popen|call",
+      "file": "tools/isolated_tenant_lab.py",
+      "line": 315,
+      "col": 20,
+      "call": "subprocess.Popen",
+      "qualname": "AegisProcess.__init__",
+      "module": "tools.isolated_tenant_lab",
+      "kind": "call",
+      "classification": "helper_allowed",
+      "follow_up": null
+    },
+    {
+      "key": "tools/isolated_tenant_lab.py|validate.audit_state|subprocess.run|call",
+      "file": "tools/isolated_tenant_lab.py",
+      "line": 516,
+      "col": 19,
+      "call": "subprocess.run",
+      "qualname": "validate.audit_state",
+      "module": "tools.isolated_tenant_lab",
+      "kind": "call",
+      "classification": "helper_allowed",
+      "follow_up": null
+    }
+  ],
+  "wrappers": [
+    {
+      "key": "aegis/agent.py|run",
+      "file": "aegis/agent.py",
+      "line": 38,
+      "qualname": "run",
+      "module": "aegis.agent",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "aegis/intel/engines.py|_spawn_engine_proc.factory|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/agent.py|_stage_scan",
+      "file": "aegis/agent.py",
+      "line": 199,
+      "qualname": "_stage_scan",
+      "module": "aegis.agent",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "aegis/intel/engines.py|_spawn_engine_proc.factory|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/agent.py|_stage_fix",
+      "file": "aegis/agent.py",
+      "line": 370,
+      "qualname": "_stage_fix",
+      "module": "aegis.agent",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "aegis/intel/engines.py|_spawn_engine_proc.factory|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/commands/handlers.py|handle_verify",
+      "file": "aegis/commands/handlers.py",
+      "line": 629,
+      "qualname": "handle_verify",
+      "module": "aegis.commands.handlers",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "aegis/intel/engines.py|_spawn_engine_proc.factory|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/commands/handlers.py|_verify_remediated",
+      "file": "aegis/commands/handlers.py",
+      "line": 883,
+      "qualname": "_verify_remediated",
+      "module": "aegis.commands.handlers",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "aegis/intel/engines.py|_spawn_engine_proc.factory|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/adapter.py|ProcessSupervisor.terminate_all",
+      "file": "aegis/fabric/adapter.py",
+      "line": 368,
+      "qualname": "ProcessSupervisor.terminate_all",
+      "module": "aegis.fabric.adapter",
+      "reaches": [
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/api_surface.py|_resolve_katana",
+      "file": "aegis/fabric/api_surface.py",
+      "line": 145,
+      "qualname": "_resolve_katana",
+      "module": "aegis.fabric.api_surface",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/api_surface.py|_probe_katana_version",
+      "file": "aegis/fabric/api_surface.py",
+      "line": 189,
+      "qualname": "_probe_katana_version",
+      "module": "aegis.fabric.api_surface",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/api_surface.py|katana_availability",
+      "file": "aegis/fabric/api_surface.py",
+      "line": 200,
+      "qualname": "katana_availability",
+      "module": "aegis.fabric.api_surface",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/api_surface.py|crawl_api_surface",
+      "file": "aegis/fabric/api_surface.py",
+      "line": 504,
+      "qualname": "crawl_api_surface",
+      "module": "aegis.fabric.api_surface",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/business_logic_security.py|current_revision",
+      "file": "aegis/fabric/business_logic_security.py",
+      "line": 1087,
+      "qualname": "current_revision",
+      "module": "aegis.fabric.business_logic_security",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/capability_app.py|_run_sca_secret",
+      "file": "aegis/fabric/capability_app.py",
+      "line": 1377,
+      "qualname": "_run_sca_secret",
+      "module": "aegis.fabric.capability_app",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/capability_app.py|_run_sbom",
+      "file": "aegis/fabric/capability_app.py",
+      "line": 1406,
+      "qualname": "_run_sbom",
+      "module": "aegis.fabric.capability_app",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/capability_app.py|_run_net_dns",
+      "file": "aegis/fabric/capability_app.py",
+      "line": 1487,
+      "qualname": "_run_net_dns",
+      "module": "aegis.fabric.capability_app",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/capability_app.py|_run_api_surface",
+      "file": "aegis/fabric/capability_app.py",
+      "line": 1540,
+      "qualname": "_run_api_surface",
+      "module": "aegis.fabric.capability_app",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/capability_app.py|run_capability",
+      "file": "aegis/fabric/capability_app.py",
+      "line": 2373,
+      "qualname": "run_capability",
+      "module": "aegis.fabric.capability_app",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/demo.py|main",
+      "file": "aegis/fabric/demo.py",
+      "line": 105,
+      "qualname": "main",
+      "module": "aegis.fabric.demo",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/gate.py|FabricGate.probe",
+      "file": "aegis/fabric/gate.py",
+      "line": 360,
+      "qualname": "FabricGate.probe",
+      "module": "aegis.fabric.gate",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "aegis/intel/engines.py|_spawn_engine_proc.factory|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/gate.py|FabricGate._legacy_run",
+      "file": "aegis/fabric/gate.py",
+      "line": 494,
+      "qualname": "FabricGate._legacy_run",
+      "module": "aegis.fabric.gate",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "aegis/intel/engines.py|_spawn_engine_proc.factory|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/gate.py|FabricGate._capture_legacy_artifacts",
+      "file": "aegis/fabric/gate.py",
+      "line": 572,
+      "qualname": "FabricGate._capture_legacy_artifacts",
+      "module": "aegis.fabric.gate",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/gate.py|FabricGate._fabric_run",
+      "file": "aegis/fabric/gate.py",
+      "line": 651,
+      "qualname": "FabricGate._fabric_run",
+      "module": "aegis.fabric.gate",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/gate.py|FabricGate._shadow_plan_run",
+      "file": "aegis/fabric/gate.py",
+      "line": 737,
+      "qualname": "FabricGate._shadow_plan_run",
+      "module": "aegis.fabric.gate",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/gate.py|FabricGate._shadow_import_run",
+      "file": "aegis/fabric/gate.py",
+      "line": 799,
+      "qualname": "FabricGate._shadow_import_run",
+      "module": "aegis.fabric.gate",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/gate.py|FabricGate._config_denied",
+      "file": "aegis/fabric/gate.py",
+      "line": 893,
+      "qualname": "FabricGate._config_denied",
+      "module": "aegis.fabric.gate",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/gate.py|FabricGate._provider_unavailable",
+      "file": "aegis/fabric/gate.py",
+      "line": 963,
+      "qualname": "FabricGate._provider_unavailable",
+      "module": "aegis.fabric.gate",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/gate.py|FabricGate.run_capability",
+      "file": "aegis/fabric/gate.py",
+      "line": 1087,
+      "qualname": "FabricGate.run_capability",
+      "module": "aegis.fabric.gate",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/gate.py|probe_fingerprint",
+      "file": "aegis/fabric/gate.py",
+      "line": 1131,
+      "qualname": "probe_fingerprint",
+      "module": "aegis.fabric.gate",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "aegis/intel/engines.py|_spawn_engine_proc.factory|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/gate.py|run_capability",
+      "file": "aegis/fabric/gate.py",
+      "line": 1157,
+      "qualname": "run_capability",
+      "module": "aegis.fabric.gate",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/gitleaks_scan.py|resolve_gitleaks",
+      "file": "aegis/fabric/gitleaks_scan.py",
+      "line": 140,
+      "qualname": "resolve_gitleaks",
+      "module": "aegis.fabric.gitleaks_scan",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/gitleaks_scan.py|probe_gitleaks_version",
+      "file": "aegis/fabric/gitleaks_scan.py",
+      "line": 179,
+      "qualname": "probe_gitleaks_version",
+      "module": "aegis.fabric.gitleaks_scan",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/gitleaks_scan.py|gitleaks_scan_availability",
+      "file": "aegis/fabric/gitleaks_scan.py",
+      "line": 195,
+      "qualname": "gitleaks_scan_availability",
+      "module": "aegis.fabric.gitleaks_scan",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/gitleaks_scan.py|scan_authorized_source",
+      "file": "aegis/fabric/gitleaks_scan.py",
+      "line": 567,
+      "qualname": "scan_authorized_source",
+      "module": "aegis.fabric.gitleaks_scan",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/net_dns.py|resolve_dnsx",
+      "file": "aegis/fabric/net_dns.py",
+      "line": 140,
+      "qualname": "resolve_dnsx",
+      "module": "aegis.fabric.net_dns",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/net_dns.py|probe_dnsx_version",
+      "file": "aegis/fabric/net_dns.py",
+      "line": 170,
+      "qualname": "probe_dnsx_version",
+      "module": "aegis.fabric.net_dns",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/net_dns.py|dnsx_availability",
+      "file": "aegis/fabric/net_dns.py",
+      "line": 185,
+      "qualname": "dnsx_availability",
+      "module": "aegis.fabric.net_dns",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/net_dns.py|read_dns_records",
+      "file": "aegis/fabric/net_dns.py",
+      "line": 540,
+      "qualname": "read_dns_records",
+      "module": "aegis.fabric.net_dns",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/orchestration.py|resolve_provider_version",
+      "file": "aegis/fabric/orchestration.py",
+      "line": 193,
+      "qualname": "resolve_provider_version",
+      "module": "aegis.fabric.orchestration",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/orchestration.py|run_provider_exe",
+      "file": "aegis/fabric/orchestration.py",
+      "line": 246,
+      "qualname": "run_provider_exe",
+      "module": "aegis.fabric.orchestration",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/orchestration.py|run_provider_exe._terminate_tree",
+      "file": "aegis/fabric/orchestration.py",
+      "line": 308,
+      "qualname": "run_provider_exe._terminate_tree",
+      "module": "aegis.fabric.orchestration",
+      "reaches": [
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/orchestration.py|FabricPipeline.run",
+      "file": "aegis/fabric/orchestration.py",
+      "line": 981,
+      "qualname": "FabricPipeline.run",
+      "module": "aegis.fabric.orchestration",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/osv_scanner.py|resolve_osv_scanner",
+      "file": "aegis/fabric/osv_scanner.py",
+      "line": 148,
+      "qualname": "resolve_osv_scanner",
+      "module": "aegis.fabric.osv_scanner",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/osv_scanner.py|probe_osv_scanner_version",
+      "file": "aegis/fabric/osv_scanner.py",
+      "line": 181,
+      "qualname": "probe_osv_scanner_version",
+      "module": "aegis.fabric.osv_scanner",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/osv_scanner.py|osv_scanner_availability",
+      "file": "aegis/fabric/osv_scanner.py",
+      "line": 197,
+      "qualname": "osv_scanner_availability",
+      "module": "aegis.fabric.osv_scanner",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/osv_scanner.py|scan_authorized_source",
+      "file": "aegis/fabric/osv_scanner.py",
+      "line": 590,
+      "qualname": "scan_authorized_source",
+      "module": "aegis.fabric.osv_scanner",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/phase_05_demo.py|main",
+      "file": "aegis/fabric/phase_05_demo.py",
+      "line": 147,
+      "qualname": "main",
+      "module": "aegis.fabric.phase_05_demo",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/phase_06_demo.py|main",
+      "file": "aegis/fabric/phase_06_demo.py",
+      "line": 207,
+      "qualname": "main",
+      "module": "aegis.fabric.phase_06_demo",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/phase_07_demo.py|main",
+      "file": "aegis/fabric/phase_07_demo.py",
+      "line": 62,
+      "qualname": "main",
+      "module": "aegis.fabric.phase_07_demo",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/phase_08_demo.py|main",
+      "file": "aegis/fabric/phase_08_demo.py",
+      "line": 93,
+      "qualname": "main",
+      "module": "aegis.fabric.phase_08_demo",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/phase_09_demo.py|main",
+      "file": "aegis/fabric/phase_09_demo.py",
+      "line": 95,
+      "qualname": "main",
+      "module": "aegis.fabric.phase_09_demo",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/phase_10_demo.py|main",
+      "file": "aegis/fabric/phase_10_demo.py",
+      "line": 104,
+      "qualname": "main",
+      "module": "aegis.fabric.phase_10_demo",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/phase_11_demo.py|main",
+      "file": "aegis/fabric/phase_11_demo.py",
+      "line": 125,
+      "qualname": "main",
+      "module": "aegis.fabric.phase_11_demo",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/phase_12_certification.py|current_revision",
+      "file": "aegis/fabric/phase_12_certification.py",
+      "line": 357,
+      "qualname": "current_revision",
+      "module": "aegis.fabric.phase_12_certification",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/phase_12_demo.py|main",
+      "file": "aegis/fabric/phase_12_demo.py",
+      "line": 273,
+      "qualname": "main",
+      "module": "aegis.fabric.phase_12_demo",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/phase_12_demo.py|main.conduit",
+      "file": "aegis/fabric/phase_12_demo.py",
+      "line": 306,
+      "qualname": "main.conduit",
+      "module": "aegis.fabric.phase_12_demo",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/phase_13_certification.py|current_revision",
+      "file": "aegis/fabric/phase_13_certification.py",
+      "line": 370,
+      "qualname": "current_revision",
+      "module": "aegis.fabric.phase_13_certification",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/phase_13_demo.py|main",
+      "file": "aegis/fabric/phase_13_demo.py",
+      "line": 159,
+      "qualname": "main",
+      "module": "aegis.fabric.phase_13_demo",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/phase_13_demo.py|main.conduit",
+      "file": "aegis/fabric/phase_13_demo.py",
+      "line": 190,
+      "qualname": "main.conduit",
+      "module": "aegis.fabric.phase_13_demo",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/phase_13_demo.py|main.twin_conduit",
+      "file": "aegis/fabric/phase_13_demo.py",
+      "line": 195,
+      "qualname": "main.twin_conduit",
+      "module": "aegis.fabric.phase_13_demo",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/phase_14_demo.py|main",
+      "file": "aegis/fabric/phase_14_demo.py",
+      "line": 260,
+      "qualname": "main",
+      "module": "aegis.fabric.phase_14_demo",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/process_tree.py|_abort_suspended_process",
+      "file": "aegis/fabric/process_tree.py",
+      "line": 409,
+      "qualname": "_abort_suspended_process",
+      "module": "aegis.fabric.process_tree",
+      "reaches": [
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "helper_allowed"
+    },
+    {
+      "key": "aegis/fabric/process_tree.py|terminate_many",
+      "file": "aegis/fabric/process_tree.py",
+      "line": 674,
+      "qualname": "terminate_many",
+      "module": "aegis.fabric.process_tree",
+      "reaches": [
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "helper_allowed"
+    },
+    {
+      "key": "aegis/fixes/__init__.py|verify_fixes",
+      "file": "aegis/fixes/__init__.py",
+      "line": 348,
+      "qualname": "verify_fixes",
+      "module": "aegis.fixes",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "aegis/intel/engines.py|_spawn_engine_proc.factory|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/intel/engines.py|_terminate_engine_tree",
+      "file": "aegis/intel/engines.py",
+      "line": 193,
+      "qualname": "_terminate_engine_tree",
+      "module": "aegis.intel.engines",
+      "reaches": [
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "helper_allowed"
+    },
+    {
+      "key": "aegis/intel/engines.py|_spawn_engine_proc",
+      "file": "aegis/intel/engines.py",
+      "line": 247,
+      "qualname": "_spawn_engine_proc",
+      "module": "aegis.intel.engines",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "aegis/intel/engines.py|_spawn_engine_proc.factory|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/intel/engines.py|_run",
+      "file": "aegis/intel/engines.py",
+      "line": 296,
+      "qualname": "_run",
+      "module": "aegis.intel.engines",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "aegis/intel/engines.py|_spawn_engine_proc.factory|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/intel/engines.py|_probe_engine_version",
+      "file": "aegis/intel/engines.py",
+      "line": 460,
+      "qualname": "_probe_engine_version",
+      "module": "aegis.intel.engines",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "aegis/intel/engines.py|_spawn_engine_proc.factory|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/intel/engines.py|engine_status",
+      "file": "aegis/intel/engines.py",
+      "line": 489,
+      "qualname": "engine_status",
+      "module": "aegis.intel.engines",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "aegis/intel/engines.py|_spawn_engine_proc.factory|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/intel/engines.py|probe_urls",
+      "file": "aegis/intel/engines.py",
+      "line": 578,
+      "qualname": "probe_urls",
+      "module": "aegis.intel.engines",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "aegis/intel/engines.py|_spawn_engine_proc.factory|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/intel/engines.py|probe_tech_only",
+      "file": "aegis/intel/engines.py",
+      "line": 664,
+      "qualname": "probe_tech_only",
+      "module": "aegis.intel.engines",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "aegis/intel/engines.py|_spawn_engine_proc.factory|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/intel/engines.py|discover_content",
+      "file": "aegis/intel/engines.py",
+      "line": 673,
+      "qualname": "discover_content",
+      "module": "aegis.intel.engines",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "aegis/intel/engines.py|_spawn_engine_proc.factory|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/intel/engines.py|run_sqlmap",
+      "file": "aegis/intel/engines.py",
+      "line": 742,
+      "qualname": "run_sqlmap",
+      "module": "aegis.intel.engines",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "aegis/intel/engines.py|_spawn_engine_proc.factory|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/intel/engines.py|run_nuclei_multi",
+      "file": "aegis/intel/engines.py",
+      "line": 862,
+      "qualname": "run_nuclei_multi",
+      "module": "aegis.intel.engines",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "aegis/intel/engines.py|_spawn_engine_proc.factory|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/intel/proof_examples.py|golden_command_capture_example",
+      "file": "aegis/intel/proof_examples.py",
+      "line": 244,
+      "qualname": "golden_command_capture_example",
+      "module": "aegis.intel.proof_examples",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "aegis/intel/engines.py|_spawn_engine_proc.factory|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/intel/proof_examples.py|run_fixture",
+      "file": "aegis/intel/proof_examples.py",
+      "line": 320,
+      "qualname": "run_fixture",
+      "module": "aegis.intel.proof_examples",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "aegis/intel/engines.py|_spawn_engine_proc.factory|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/intel/scanner.py|run_nuclei",
+      "file": "aegis/intel/scanner.py",
+      "line": 18,
+      "qualname": "run_nuclei",
+      "module": "aegis.intel.scanner",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "aegis/intel/engines.py|_spawn_engine_proc.factory|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/intel/source_scan.py|scan_repo",
+      "file": "aegis/intel/source_scan.py",
+      "line": 66,
+      "qualname": "scan_repo",
+      "module": "aegis.intel.source_scan",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "aegis/intel/engines.py|_spawn_engine_proc.factory|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/intel/verification.py|run_nuclei",
+      "file": "aegis/intel/verification.py",
+      "line": 81,
+      "qualname": "run_nuclei",
+      "module": "aegis.intel.verification",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "aegis/intel/engines.py|_spawn_engine_proc.factory|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/web/driver.py|Session.start",
+      "file": "aegis/web/driver.py",
+      "line": 320,
+      "qualname": "Session.start",
+      "module": "aegis.web.driver",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "aegis/intel/engines.py|_spawn_engine_proc.factory|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/web/driver.py|Session.start._run_and_finish",
+      "file": "aegis/web/driver.py",
+      "line": 329,
+      "qualname": "Session.start._run_and_finish",
+      "module": "aegis.web.driver",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "aegis/intel/engines.py|_spawn_engine_proc.factory|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "aegis/web/driver.py|Session._run",
+      "file": "aegis/web/driver.py",
+      "line": 368,
+      "qualname": "Session._run",
+      "module": "aegis.web.driver",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "aegis/intel/engines.py|_spawn_engine_proc.factory|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "config/settings.py|_probe_httpx_version",
+      "file": "config/settings.py",
+      "line": 165,
+      "qualname": "_probe_httpx_version",
+      "module": "config.settings",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "config/settings.py|_contained_probe|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "config/settings.py|_resolve_httpx",
+      "file": "config/settings.py",
+      "line": 194,
+      "qualname": "_resolve_httpx",
+      "module": "config.settings",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "config/settings.py|_contained_probe|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "config/settings.py|_probe_gitleaks_version",
+      "file": "config/settings.py",
+      "line": 273,
+      "qualname": "_probe_gitleaks_version",
+      "module": "config.settings",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "config/settings.py|_contained_probe|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "config/settings.py|_resolve_gitleaks",
+      "file": "config/settings.py",
+      "line": 285,
+      "qualname": "_resolve_gitleaks",
+      "module": "config.settings",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "config/settings.py|_contained_probe|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "config/settings.py|_probe_osv_scanner_version",
+      "file": "config/settings.py",
+      "line": 348,
+      "qualname": "_probe_osv_scanner_version",
+      "module": "config.settings",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "config/settings.py|_contained_probe|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "config/settings.py|_resolve_osv_scanner",
+      "file": "config/settings.py",
+      "line": 360,
+      "qualname": "_resolve_osv_scanner",
+      "module": "config.settings",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "config/settings.py|_contained_probe|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "config/settings.py|_probe_dnsx_version",
+      "file": "config/settings.py",
+      "line": 419,
+      "qualname": "_probe_dnsx_version",
+      "module": "config.settings",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "config/settings.py|_contained_probe|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "config/settings.py|_resolve_dnsx",
+      "file": "config/settings.py",
+      "line": 431,
+      "qualname": "_resolve_dnsx",
+      "module": "config.settings",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "config/settings.py|_contained_probe|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "tools/demo_compliance_export.py|main",
+      "file": "tools/demo_compliance_export.py",
+      "line": 93,
+      "qualname": "main",
+      "module": "tools.demo_compliance_export",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/contained_exec.py|run_contained|subprocess.Popen|call",
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "tools/isolated_tenant_lab.py|validate",
+      "file": "tools/isolated_tenant_lab.py",
+      "line": 438,
+      "qualname": "validate",
+      "module": "tools.isolated_tenant_lab",
+      "reaches": [
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "tools/isolated_tenant_lab.py|validate.audit_state|subprocess.run|call"
+      ],
+      "classification": "helper_allowed"
+    },
+    {
+      "key": "tools/isolated_tenant_lab.py|main",
+      "file": "tools/isolated_tenant_lab.py",
+      "line": 1488,
+      "qualname": "main",
+      "module": "tools.isolated_tenant_lab",
+      "reaches": [
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "tools/isolated_tenant_lab.py|provision|subprocess.run|call",
+        "tools/isolated_tenant_lab.py|run_cli|subprocess.run|call",
+        "tools/isolated_tenant_lab.py|validate.audit_state|subprocess.run|call"
+      ],
+      "classification": "helper_allowed"
+    },
+    {
+      "key": "web.py|check",
+      "file": "web.py",
+      "line": 195,
+      "qualname": "check",
+      "module": "web",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "aegis/intel/engines.py|_spawn_engine_proc.factory|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    },
+    {
+      "key": "web.py|main",
+      "file": "web.py",
+      "line": 288,
+      "qualname": "main",
+      "module": "web",
+      "reaches": [
+        "subprocess.Popen",
+        "subprocess.run"
+      ],
+      "reaches_sites": [
+        "aegis/fabric/process_tree.py|create_contained_process|subprocess.Popen|dynamic_reference",
+        "aegis/fabric/process_tree.py|terminate_process_tree|subprocess.run|call",
+        "aegis/intel/engines.py|_spawn_engine_proc.factory|subprocess.Popen|call"
+      ],
+      "classification": "contained+helper_allowed"
+    }
+  ]
+}
