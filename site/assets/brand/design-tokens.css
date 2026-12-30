@@ -1,0 +1,39 @@
+/* AEGIS Showcase Design System
+ * Aligned with aegis/web/static/css/brand.css
+ * Obsidian/charcoal surfaces · Electric Blue / Cyan accents · Tabular numbers
+ */
+:root {
+  --bg-obsidian: #090b10;
+  --bg-slate: #0f1219;
+  --bg-elevated: #151923;
+  --bg-hover: #1c2230;
+  --bg-active: #232b3d;
+
+  --text-hi: #f3f5f8;
+  --text-mid: #a4adbc;
+  --text-lo: #6c7689;
+
+  --line: rgba(255, 255, 255, 0.08);
+  --line-strong: rgba(255, 255, 255, 0.16);
+
+  --accent-blue: #3b82f6;
+  --accent-cyan: #22d3ee;
+  --accent-indigo: #6366f1;
+  --accent-dim: rgba(59, 130, 246, 0.12);
+  --accent-border: rgba(59, 130, 246, 0.36);
+
+  --sev-critical: #ef4444;
+  --sev-high: #f97316;
+  --sev-medium: #f59e0b;
+  --sev-low: #38bdf8;
+  --sev-info: #64748b;
+  --sev-ok: #10b981;
+
+  --font-sans: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, system-ui, sans-serif;
+  --font-mono: ui-monospace, "Cascadia Code", "JetBrains Mono", Consolas, monospace;
+
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --ease-ui: cubic-bezier(0.16, 1, 0.3, 1);
+}

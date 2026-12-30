@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 280 64" width="280" height="64" role="img" aria-label="AEGIS Logo">
+  <defs>
+    <linearGradient id="aegisBgW" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="100%" stop-color="#090b10"/>
+    </linearGradient>
+    <linearGradient id="aegisStrokeW" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#3b82f6"/>
+      <stop offset="100%" stop-color="#22d3ee"/>
+    </linearGradient>
+  </defs>
+  <rect x="4" y="8" width="48" height="48" rx="11" fill="url(#aegisBgW)" stroke="rgba(255,255,255,0.16)" stroke-width="1.5"/>
+  <path d="M28 15L42 20.8V31C42 39.8 36 46.8 28 49C20 46.8 14 39.8 14 31V20.8L28 15Z"
+        fill="rgba(59,130,246,0.12)" stroke="url(#aegisStrokeW)" stroke-width="2" stroke-linejoin="round"/>
+  <path d="M23.5 32L26.8 35.3L33.5 27.8" fill="none" stroke="#22d3ee" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/>
+  <text x="66" y="34" fill="#f3f5f8" font-family="Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif" font-size="22" font-weight="700" letter-spacing="2.2">AEGIS</text>
+  <text x="67" y="50" fill="#6c7689" font-family="'JetBrains Mono', Consolas, monospace" font-size="10.5" font-weight="500" letter-spacing="1.4">EVIDENCE-FIRST WORKBENCH</text>
+</svg>
