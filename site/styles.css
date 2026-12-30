@@ -185,8 +185,30 @@ body {
 .card h3 { margin: 0 0 8px; font-size: 17px; }
 .card p { margin: 0; color: var(--text-mid); font-size: 14px; }
 
-/* Video box */
+/* Video box & caption controls */
 .video-layout { display: grid; grid-template-columns: 1.45fr 1fr; gap: 28px; align-items: start; }
+.video-controls-bar {
+  display: flex; flex-wrap: wrap; align-items: center; gap: 12px;
+  padding: 12px 16px; background: var(--bg-elevated); border-top: 1px solid var(--line);
+}
+.captions-btn[aria-pressed="true"] {
+  background: var(--accent-dim); color: #93c5fd; border-color: rgba(59, 130, 246, 0.45);
+}
+.captions-btn[aria-pressed="false"] {
+  background: var(--bg-obsidian); color: var(--text-mid); border-color: var(--line-strong);
+}
+.video-caption-note { font-size: 12.5px; color: var(--text-mid); line-height: 1.4; }
+video::cue {
+  background-color: rgba(9, 11, 16, 0.86);
+  color: #f3f5f8;
+  font-family: var(--font-sans);
+  font-size: clamp(9.5px, 0.95vw, 13.5px);
+  line-height: 1.32;
+}
+video:fullscreen::cue {
+  font-size: clamp(14px, 1.35vw, 20px);
+  line-height: 1.36;
+}
 .chapter-list { display: flex; flex-direction: column; gap: 10px; }
 .chapter-btn {
   width: 100%; text-align: left; background: var(--bg-obsidian);

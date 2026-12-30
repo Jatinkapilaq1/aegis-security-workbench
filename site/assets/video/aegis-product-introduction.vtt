@@ -1,29 +1,49 @@
 WEBVTT
 
 1
-00:00:00.100 --> 00:00:10.747
-Security teams face a persistent gap between scanner noise and verifiable proof. Too often, tools promote unverified guesses and invent risk scores without evidence.
+00:00:00.100 --> 00:00:10.747 align:center position:50% size:90% line:93%
+Security teams face a persistent gap
+between scanner noise and verifiable proof.
+Too often, tools promote unverified guesses
+and invent risk scores without evidence.
 
 2
-00:00:10.947 --> 00:00:22.455
-Meet AEGIS, a local-first, evidence-first cybersecurity workbench. Its rule is simple: never fabricate a finding, a risk score, or a compliance claim.
+00:00:10.947 --> 00:00:22.455 align:center position:50% size:90% line:93%
+Meet AEGIS, a local-first,
+evidence-first cybersecurity workbench.
+Its rule is simple: never fabricate
+a finding, a risk score, or a compliance claim.
 
 3
-00:00:22.655 --> 00:00:32.362
-Inside the dark SOC workspace, analysts review real backend posture, system readiness, and the Sentinel alerting ledger with clean, tabular clarity.
+00:00:22.655 --> 00:00:32.362 align:center position:50% size:90% line:93%
+Inside the dark SOC workspace,
+analysts review real backend posture,
+system readiness, and the Sentinel
+alerting ledger with clean, tabular clarity.
 
 4
-00:00:32.562 --> 00:00:43.105
-The setup and capabilities view inspects local tools honestly. Present engines report ready, while missing optional scanners surface transparently without blocking the session.
+00:00:32.562 --> 00:00:43.105 align:center position:50% size:90% line:93%
+The setup and capabilities view inspects
+local tools honestly. Present engines report
+ready, while missing optional scanners
+surface transparently without blocking the session.
 
 5
-00:00:43.305 --> 00:00:57.552
-Passive HTTP analysis inspects headers, CORS, CSP, cookies, and exposed routes. Provenance persists across hash-chained audit logs, Sentinel alerts, and SHA-256 verified PDF and Excel reports.
+00:00:43.305 --> 00:00:57.552 align:center position:50% size:90% line:93%
+Passive HTTP analysis inspects headers,
+CORS, CSP, cookies, and exposed routes.
+Provenance persists across hash-chained audit logs,
+Sentinel alerts, and SHA-256 verified PDF and Excel reports.
 
 6
-00:00:57.752 --> 00:01:09.454
-AEGIS enforces fail-closed target allowlists, application RBAC, and pre-egress LLM redaction, running offline or against local Ollama models as a Classification C review candidate.
+00:00:57.752 --> 00:01:09.454 align:center position:50% size:90% line:93%
+AEGIS enforces fail-closed target allowlists,
+application RBAC, and pre-egress LLM redaction,
+running offline or against local Ollama models
+as a Classification C review candidate.
 
 7
-00:01:09.654 --> 00:01:19.287
-Explore the interactive synthetic preview right in your browser, inspect the Apache-licensed Python codebase on GitHub, and share your engineering feedback.
+00:01:09.654 --> 00:01:19.287 align:center position:50% size:90% line:93%
+Explore the interactive synthetic preview
+right in your browser, inspect the Apache-licensed
+Python codebase on GitHub, and share your engineering feedback.

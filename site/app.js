@@ -590,8 +590,59 @@
       });
     }
 
-    // Video chapters
+    // Video chapters & captions toggle
     const video = document.getElementById("intro-video");
+    const captionsBtn = document.getElementById("captions-toggle");
+    const videoWinCaption = document.getElementById("video-win-caption");
+    let captionsDesired = true;
+
+    function primaryCaptionTrack() {
+      if (!video || !video.textTracks || !video.textTracks.length) return null;
+      const tracks = Array.from(video.textTracks);
+      return tracks.find((t) => t.kind === "captions" || t.language === "en") || tracks[0];
+    }
+
+    function updateCaptionsUi(enabled) {
+      if (captionsBtn) {
+        captionsBtn.setAttribute("aria-pressed", enabled ? "true" : "false");
+        captionsBtn.textContent = enabled ? "Captions: ON" : "Captions: OFF";
+      }
+      if (videoWinCaption) {
+        videoWinCaption.textContent = `aegis-product-introduction.mp4 · 1080p · Captions ${enabled ? "ON" : "OFF"}`;
+      }
+    }
+
+    function applyCaptionMode(enabled) {
+      captionsDesired = Boolean(enabled);
+      const track = primaryCaptionTrack();
+      if (track) {
+        track.mode = captionsDesired ? "showing" : "disabled";
+      }
+      updateCaptionsUi(captionsDesired);
+    }
+
+    if (video) {
+      applyCaptionMode(true);
+      video.addEventListener("loadedmetadata", () => {
+        applyCaptionMode(captionsDesired);
+      });
+      if (video.textTracks && typeof video.textTracks.addEventListener === "function") {
+        video.textTracks.addEventListener("change", () => {
+          const track = primaryCaptionTrack();
+          if (!track) return;
+          const isShowing = track.mode === "showing";
+          captionsDesired = isShowing;
+          updateCaptionsUi(isShowing);
+        });
+      }
+    }
+
+    if (captionsBtn) {
+      captionsBtn.addEventListener("click", () => {
+        applyCaptionMode(!captionsDesired);
+      });
+    }
+
     document.querySelectorAll(".chapter-btn").forEach((btn) => {
       btn.addEventListener("click", () => {
         if (!video) return;
